@@ -3,7 +3,7 @@
     "default": true,
     "provider": "Google",
     "reasoning": false,
-    "ttft": 33020,
+    "ttft": 19859,
     "model": "gemini-flash-lite-latest",
     "id": "Google::gemini-flash-lite-latest"
   },
@@ -11,15 +11,7 @@
     "default": false,
     "provider": "Google",
     "reasoning": false,
-    "ttft": 3534,
-    "model": "gemini-3.5-flash",
-    "id": "Google::gemini-3.5-flash"
-  },
-  {
-    "default": false,
-    "provider": "Google",
-    "reasoning": false,
-    "ttft": 8171,
+    "ttft": 832,
     "model": "gemini-3.5-flash-lite",
     "id": "Google::gemini-3.5-flash-lite"
   },
@@ -27,7 +19,7 @@
     "default": false,
     "provider": "Google",
     "reasoning": false,
-    "ttft": 4680,
+    "ttft": 8773,
     "model": "gemini-3.6-flash",
     "id": "Google::gemini-3.6-flash"
   },
@@ -35,7 +27,7 @@
     "default": false,
     "provider": "OpenRouter",
     "reasoning": true,
-    "ttft": 2615,
+    "ttft": 3033,
     "model": "stealth/tinsel-alpha",
     "id": "OpenRouter::stealth/tinsel-alpha"
   },
@@ -43,7 +35,7 @@
     "default": false,
     "provider": "Cline",
     "reasoning": false,
-    "ttft": 41668,
+    "ttft": 17008,
     "model": "~recursive/flint-latest:free",
     "id": "Cline::~recursive/flint-latest:free"
   },
@@ -51,7 +43,7 @@
     "default": false,
     "provider": "Cline",
     "reasoning": false,
-    "ttft": 81277,
+    "ttft": 22968,
     "model": "recursive/flint-v1.1:free",
     "id": "Cline::recursive/flint-v1.1:free"
   },
@@ -59,15 +51,15 @@
     "default": false,
     "provider": "Cline",
     "reasoning": false,
-    "ttft": 764,
-    "model": "liquid/lfm-3-1.7b:free",
-    "id": "Cline::liquid/lfm-3-1.7b:free"
+    "ttft": 8221,
+    "model": "particle-ai/particle-1:free",
+    "id": "Cline::particle-ai/particle-1:free"
   },
   {
     "default": false,
     "provider": "NVIDIA",
     "reasoning": false,
-    "ttft": 328,
+    "ttft": 268,
     "model": "nvidia/nemotron-3.5-bolt-e4b",
     "id": "NVIDIA::nvidia/nemotron-3.5-bolt-e4b"
   },
@@ -75,16 +67,8 @@
     "default": false,
     "provider": "NVIDIA",
     "reasoning": false,
-    "ttft": 283,
+    "ttft": 342,
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
     "id": "NVIDIA::nvidia/nemotron-3.5-super-vl-120b-a12b"
-  },
-  {
-    "default": false,
-    "provider": "NVIDIA",
-    "reasoning": false,
-    "ttft": 20369,
-    "model": "z-ai/glm-5.3-flash",
-    "id": "NVIDIA::z-ai/glm-5.3-flash"
   }
 ]
