@@ -1,9 +1,17 @@
 [
   {
+    "default": false,
+    "provider": "Google",
+    "reasoning": false,
+    "ttft": 25947,
+    "model": "gemma-4-31b-it",
+    "id": "Google::gemma-4-31b-it"
+  },
+  {
     "default": true,
     "provider": "Google",
     "reasoning": false,
-    "ttft": 3444,
+    "ttft": 1260,
     "model": "gemini-flash-lite-latest",
     "id": "Google::gemini-flash-lite-latest"
   },
@@ -11,15 +19,15 @@
     "default": false,
     "provider": "Google",
     "reasoning": false,
-    "ttft": 2127,
-    "model": "gemini-3-flash-preview",
-    "id": "Google::gemini-3-flash-preview"
+    "ttft": 2341,
+    "model": "gemini-3.5-flash",
+    "id": "Google::gemini-3.5-flash"
   },
   {
     "default": false,
     "provider": "Google",
     "reasoning": false,
-    "ttft": 379,
+    "ttft": 7900,
     "model": "gemini-3.5-flash-lite",
     "id": "Google::gemini-3.5-flash-lite"
   },
@@ -27,31 +35,31 @@
     "default": false,
     "provider": "Google",
     "reasoning": false,
-    "ttft": 54104,
+    "ttft": 86420,
     "model": "gemini-3.6-flash",
     "id": "Google::gemini-3.6-flash"
   },
   {
     "default": false,
-    "provider": "Google",
-    "reasoning": false,
-    "ttft": 14509,
-    "model": "gemini-4-hydrogen",
-    "id": "Google::gemini-4-hydrogen"
-  },
-  {
-    "default": false,
     "provider": "OpenRouter",
     "reasoning": true,
-    "ttft": 2249,
+    "ttft": 2873,
     "model": "stealth/tinsel-alpha",
     "id": "OpenRouter::stealth/tinsel-alpha"
   },
   {
     "default": false,
+    "provider": "OpenRouter",
+    "reasoning": true,
+    "ttft": 7023,
+    "model": "particle-ai/particle-1:free",
+    "id": "OpenRouter::particle-ai/particle-1:free"
+  },
+  {
+    "default": false,
     "provider": "Cline",
     "reasoning": false,
-    "ttft": 37229,
+    "ttft": 35231,
     "model": "~recursive/flint-latest:free",
     "id": "Cline::~recursive/flint-latest:free"
   },
@@ -59,23 +67,15 @@
     "default": false,
     "provider": "Cline",
     "reasoning": false,
-    "ttft": 36224,
+    "ttft": 11413,
     "model": "recursive/flint-v1.1:free",
     "id": "Cline::recursive/flint-v1.1:free"
   },
   {
     "default": false,
-    "provider": "Cline",
-    "reasoning": false,
-    "ttft": 7130,
-    "model": "particle-ai/particle-1:free",
-    "id": "Cline::particle-ai/particle-1:free"
-  },
-  {
-    "default": false,
     "provider": "NVIDIA",
     "reasoning": false,
-    "ttft": 279,
+    "ttft": 308,
     "model": "nvidia/nemotron-3.5-bolt-e4b",
     "id": "NVIDIA::nvidia/nemotron-3.5-bolt-e4b"
   },
@@ -83,8 +83,16 @@
     "default": false,
     "provider": "NVIDIA",
     "reasoning": false,
-    "ttft": 537,
+    "ttft": 1102,
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
     "id": "NVIDIA::nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  {
+    "default": false,
+    "provider": "NVIDIA",
+    "reasoning": false,
+    "ttft": 38621,
+    "model": "z-ai/glm-5.3-flash",
+    "id": "NVIDIA::z-ai/glm-5.3-flash"
   }
 ]
