@@ -657,7 +657,7 @@ fun discoverNvidiaModels(client: OkHttpClient, apiKey: String): List<DiscoveredM
                             val modelIdLower = modelId.lowercase()
 
                             // Chỉ lấy model có chứa "gemma", "gpt" hoặc "deepseek"
-                            if (!modelIdLower.contains("gemma") && !modelIdLower.contains("glm") && !modelIdLower.contains("deepseek") && !modelIdLower.contains("bolt") && !modelIdLower.contains("super")) {
+                            if (!modelIdLower.contains("inkling-2-mini") && !modelIdLower.contains("glm") && !modelIdLower.contains("light") && !modelIdLower.contains("bolt") && !modelIdLower.contains("super")) {
                                 continue
                             }
 
