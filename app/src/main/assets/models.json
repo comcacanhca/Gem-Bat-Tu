@@ -3,23 +3,15 @@
     "default": false,
     "provider": "Google",
     "reasoning": false,
-    "ttft": 10626,
-    "model": "gemma-4-26b-a4b-it",
-    "id": "Google::gemma-4-26b-a4b-it"
-  },
-  {
-    "default": false,
-    "provider": "Google",
-    "reasoning": false,
-    "ttft": 41292,
-    "model": "gemma-4-31b-it",
-    "id": "Google::gemma-4-31b-it"
+    "ttft": 23038,
+    "model": "gemini-flash-latest",
+    "id": "Google::gemini-flash-latest"
   },
   {
     "default": true,
     "provider": "Google",
     "reasoning": false,
-    "ttft": 1255,
+    "ttft": 649,
     "model": "gemini-flash-lite-latest",
     "id": "Google::gemini-flash-lite-latest"
   },
@@ -27,7 +19,7 @@
     "default": false,
     "provider": "Google",
     "reasoning": false,
-    "ttft": 1958,
+    "ttft": 2388,
     "model": "gemini-3-flash-preview",
     "id": "Google::gemini-3-flash-preview"
   },
@@ -35,7 +27,7 @@
     "default": false,
     "provider": "Google",
     "reasoning": false,
-    "ttft": 3977,
+    "ttft": 476,
     "model": "gemini-3.1-flash-lite-preview",
     "id": "Google::gemini-3.1-flash-lite-preview"
   },
@@ -43,7 +35,7 @@
     "default": false,
     "provider": "Google",
     "reasoning": false,
-    "ttft": 597,
+    "ttft": 757,
     "model": "gemini-3.1-flash-lite",
     "id": "Google::gemini-3.1-flash-lite"
   },
@@ -51,15 +43,7 @@
     "default": false,
     "provider": "Google",
     "reasoning": false,
-    "ttft": 20511,
-    "model": "gemini-3.5-flash",
-    "id": "Google::gemini-3.5-flash"
-  },
-  {
-    "default": false,
-    "provider": "Google",
-    "reasoning": false,
-    "ttft": 404,
+    "ttft": 625,
     "model": "gemini-3.5-flash-lite",
     "id": "Google::gemini-3.5-flash-lite"
   },
@@ -67,23 +51,23 @@
     "default": false,
     "provider": "Google",
     "reasoning": false,
-    "ttft": 71620,
-    "model": "gemini-3.6-flash",
-    "id": "Google::gemini-3.6-flash"
+    "ttft": 13614,
+    "model": "gemini-3.7-flash",
+    "id": "Google::gemini-3.7-flash"
   },
   {
     "default": false,
     "provider": "Google",
     "reasoning": false,
-    "ttft": 54147,
-    "model": "gemini-3.8-flash",
-    "id": "Google::gemini-3.8-flash"
+    "ttft": 2004,
+    "model": "gemini-4-hydrogen",
+    "id": "Google::gemini-4-hydrogen"
   },
   {
     "default": false,
     "provider": "OpenRouter",
     "reasoning": true,
-    "ttft": 3017,
+    "ttft": 3018,
     "model": "meta/muse-ember-1.1:free",
     "id": "OpenRouter::meta/muse-ember-1.1:free"
   },
@@ -91,7 +75,7 @@
     "default": false,
     "provider": "OpenRouter",
     "reasoning": true,
-    "ttft": 2530,
+    "ttft": 1642,
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "id": "OpenRouter::nvidia/nemotron-3.5-super-vl:free"
   },
@@ -99,7 +83,7 @@
     "default": false,
     "provider": "NVIDIA",
     "reasoning": false,
-    "ttft": 808,
+    "ttft": 1208,
     "model": "minimaxai/minimax-m3.1-flash",
     "id": "NVIDIA::minimaxai/minimax-m3.1-flash"
   },
@@ -107,7 +91,7 @@
     "default": false,
     "provider": "NVIDIA",
     "reasoning": false,
-    "ttft": 272,
+    "ttft": 345,
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
     "id": "NVIDIA::nvidia/nemotron-3.5-super-vl-120b-a12b"
   },
@@ -115,7 +99,7 @@
     "default": false,
     "provider": "NVIDIA",
     "reasoning": false,
-    "ttft": 213,
+    "ttft": 163,
     "model": "poolside/laguna-xs-2.1",
     "id": "NVIDIA::poolside/laguna-xs-2.1"
   },
@@ -123,7 +107,7 @@
     "default": false,
     "provider": "NVIDIA",
     "reasoning": false,
-    "ttft": 2234,
+    "ttft": 388,
     "model": "stepfun-ai/step-5-preview",
     "id": "NVIDIA::stepfun-ai/step-5-preview"
   },
@@ -131,7 +115,7 @@
     "default": false,
     "provider": "NVIDIA",
     "reasoning": true,
-    "ttft": 204,
+    "ttft": 292,
     "model": "thinkingmachines/inkling-2-mini",
     "id": "NVIDIA::thinkingmachines/inkling-2-mini"
   },
@@ -139,7 +123,7 @@
     "default": false,
     "provider": "NVIDIA",
     "reasoning": true,
-    "ttft": 829,
+    "ttft": 4536,
     "model": "thinkingmachines/inkling-2-small",
     "id": "NVIDIA::thinkingmachines/inkling-2-small"
   },
@@ -147,7 +131,7 @@
     "default": false,
     "provider": "NVIDIA",
     "reasoning": false,
-    "ttft": 988,
+    "ttft": 15774,
     "model": "z-ai/glm-5.3-flash",
     "id": "NVIDIA::z-ai/glm-5.3-flash"
   }
