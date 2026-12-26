@@ -1,9 +1,17 @@
 [
   {
+    "default": false,
+    "provider": "Google",
+    "reasoning": false,
+    "ttft": 8930,
+    "model": "gemma-4-26b-a4b-it",
+    "id": "Google::gemma-4-26b-a4b-it"
+  },
+  {
     "default": true,
     "provider": "Google",
     "reasoning": false,
-    "ttft": 1183,
+    "ttft": 3316,
     "model": "gemini-flash-lite-latest",
     "id": "Google::gemini-flash-lite-latest"
   },
@@ -11,7 +19,7 @@
     "default": false,
     "provider": "Google",
     "reasoning": false,
-    "ttft": 2257,
+    "ttft": 2342,
     "model": "gemini-3-flash-preview",
     "id": "Google::gemini-3-flash-preview"
   },
@@ -19,7 +27,7 @@
     "default": false,
     "provider": "Google",
     "reasoning": false,
-    "ttft": 500,
+    "ttft": 550,
     "model": "gemini-3.1-flash-lite-preview",
     "id": "Google::gemini-3.1-flash-lite-preview"
   },
@@ -27,7 +35,7 @@
     "default": false,
     "provider": "Google",
     "reasoning": false,
-    "ttft": 335,
+    "ttft": 545,
     "model": "gemini-3.1-flash-lite",
     "id": "Google::gemini-3.1-flash-lite"
   },
@@ -35,7 +43,7 @@
     "default": false,
     "provider": "Google",
     "reasoning": false,
-    "ttft": 30681,
+    "ttft": 19979,
     "model": "gemini-3.5-flash",
     "id": "Google::gemini-3.5-flash"
   },
@@ -43,47 +51,31 @@
     "default": false,
     "provider": "Google",
     "reasoning": false,
-    "ttft": 501,
+    "ttft": 1675,
     "model": "gemini-3.5-flash-lite",
     "id": "Google::gemini-3.5-flash-lite"
   },
   {
     "default": false,
-    "provider": "Google",
-    "reasoning": false,
-    "ttft": 43681,
-    "model": "gemini-3.8-flash",
-    "id": "Google::gemini-3.8-flash"
-  },
-  {
-    "default": false,
-    "provider": "Google",
-    "reasoning": false,
-    "ttft": 81704,
-    "model": "gemini-4-hydrogen",
-    "id": "Google::gemini-4-hydrogen"
-  },
-  {
-    "default": false,
-    "provider": "Google",
-    "reasoning": false,
-    "ttft": 49991,
-    "model": "gemini-4-helium",
-    "id": "Google::gemini-4-helium"
-  },
-  {
-    "default": false,
     "provider": "NVIDIA",
     "reasoning": false,
-    "ttft": 470,
+    "ttft": 518,
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
     "id": "NVIDIA::nvidia/nemotron-3.5-super-vl-120b-a12b"
   },
   {
     "default": false,
     "provider": "NVIDIA",
+    "reasoning": false,
+    "ttft": 386,
+    "model": "qwen/qwen4-35b-a3b",
+    "id": "NVIDIA::qwen/qwen4-35b-a3b"
+  },
+  {
+    "default": false,
+    "provider": "NVIDIA",
     "reasoning": true,
-    "ttft": 544,
+    "ttft": 354,
     "model": "thinkingmachines/inkling-2-mini",
     "id": "NVIDIA::thinkingmachines/inkling-2-mini"
   }
